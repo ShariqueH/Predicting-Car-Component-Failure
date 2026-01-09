@@ -1,0 +1,3 @@
+split,rows,failure_rate
+train,8000,0.033875
+test,2000,0.034
