@@ -6,6 +6,4 @@ venv/
 ENV/
 .vscode/
 
-# Data 
-data/processed/*
 
